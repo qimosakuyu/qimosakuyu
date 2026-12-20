@@ -13,9 +13,9 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 
 | 适用鼠标 / Target Mice | 推荐驱动 / Driver | 说明 / Notes |
 |---|---|---|
-| **其余 91+ 款雷蛇鼠标与接收器**（含毒蝰 V3 Pro / V2 Pro / Mini SE / 终极版 / 8K、炼狱蝰蛇 V4 Pro / V3 Pro / V3 有线 / V3 极速版 / V2 等） | **[RazerConfig](https://github.com/qimosakuyu/RazerConfig)** | 纯 C 单文件免安装，原厂固件开箱即用；刷入对应解锁固件后自动开放该芯片支持的底层寄存器项。 |
-| **毒蝰 V4 Pro**（有线 `0x00E5` / 无线 `0x00E6`，Focus Pro 50K Gen-3） | **[ViperV4ProConfig](https://github.com/qimosakuyu/ViperV4ProConfig)** | 专版纯 C 驱动（继承原作者非商用协议），支持 4 档大白话手感预设、16K 锁相 / 自由异步与板载 Flash 持久化。 |
-| 毒蝰 V3 Pro（早期单机型旧版） | [ViperConfig](https://github.com/qimosakuyu/ViperConfig) | 早期单机型历史版本，日常请优先使用上方的 **RazerConfig**。 |
+| **雷蛇全系主流鼠标与接收器（共覆盖 91 个已知硬件 PID）**，含毒蝰 V3 Pro / V2 Pro / Mini SE / 终极版 / 8K、炼狱蝰蛇 V4 Pro / V3 Pro / V3 有线 / V3 极速版 / V2 等 | **[RazerConfig](https://github.com/qimosakuyu/RazerConfig)** | 纯 C 单文件免安装，原厂固件开箱即用；刷入对应解锁固件后自动开放该芯片支持的底层寄存器项。 |
+| **毒蝰 V4 Pro**（有线 `0x00E5` / 无线 `0x00E6`，Focus Pro 50K Gen-3） | **[ViperV4ProConfig](https://github.com/qimosakuyu/ViperV4ProConfig)** | 专版纯 C 驱动（完整保留原作者 `Qiye-Theideamaker` 协议），支持 4 档大白话手感预设、16K 锁相 / 自由异步与板载 Flash 持久化。 |
+| 毒蝰 V3 Pro（**已归档旧版，新用户勿选**） | [ViperConfig](https://github.com/qimosakuyu/ViperConfig) | 早期单机型历史版本，毒蝰 V3 Pro 用户请直接使用上方主力的 **RazerConfig**。 |
 
 ---
 
@@ -26,26 +26,26 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 ### Focus Pro 50K Gen-3
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力 |
 |---|---|---|---|
-| **毒蝰 V4 Pro** (Viper V4 Pro) | `00E5` / `00E6` | **[ViperV4ProFirmwareTools](https://github.com/qimosakuyu/ViperV4ProFirmwareTools)** | Livehook + `Block_A102` 板载掉电持久化 + 16K 锁相 / 自由异步（衍生自 Qiye-Theideamaker） |
+| **毒蝰 V4 Pro** (Viper V4 Pro) | `00E5` / `00E6` | **[ViperV4ProFirmwareTools](https://github.com/qimosakuyu/ViperV4ProFirmwareTools)** | `0B:86` 实时通道 + `Block_A102` 板载掉电持久化 + 16K 锁相 / 自由异步（衍生自 `Qiye-Theideamaker`） |
 
 ### PAW3950 (Focus Pro 30K / 35K / 45K)
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力 |
 |---|---|---|---|
-| **毒蝰 V3 Pro** (Viper V3 Pro) | `00C0` / `00C1` | **[ViperV3ProFirmwareTools](https://github.com/qimosakuyu/ViperV3ProFirmwareTools)** | Livehook + 模式表压缩 + **实验性硬件 Frame Sync 帧同步**（`v1.17.00-r3c`） |
-| **毒蝰 V2 Pro** (Viper V2 Pro) | `00A5` / `00A6` | **[ViperV2ProFirmwareTools](https://github.com/qimosakuyu/ViperV2ProFirmwareTools)** | Livehook + 16 槽模式切换自动重放 |
-| **毒蝰 Mini SE** (Viper Mini SE) | `009E` / `009F` | **[ViperMiniSEFirmwareTools](https://github.com/qimosakuyu/ViperMiniSEFirmwareTools)** | Livehook + 模式尾部重放 |
-| **炼狱蝰蛇 V4 Pro** (DeathAdder V4 Pro) | `00BE` / `00BF` | **[DeathAdderV4ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV4ProFirmwareTools)** | SUIT 离线研究 + 阈值/回滚补丁工具 |
-| **炼狱蝰蛇 V3 Pro** (DeathAdder V3 Pro) | `00B6` / `00B7` | **[DeathAdderV3ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3ProFirmwareTools)** | Livehook + 模式尾部重放 |
-| **炼狱蝰蛇 V3 有线** (DeathAdder V3 Wired) | `00B2`（纯有线） | **[DeathAdderV3WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3WiredFirmwareTools)** | Livehook + 20K 传感器配置 + USB 挂起恢复重放 |
+| **毒蝰 V3 Pro** (Viper V3 Pro) | `00C0` / `00C1` | **[ViperV3ProFirmwareTools](https://github.com/qimosakuyu/ViperV3ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参 + **实验性硬件 Frame Sync 帧同步**（`v1.17.00-r3c`） |
+| **毒蝰 V2 Pro** (Viper V2 Pro) | `00A5` / `00A6` | **[ViperV2ProFirmwareTools](https://github.com/qimosakuyu/ViperV2ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
+| **毒蝰 Mini SE** (Viper Mini SE) | `009E` / `009F` | **[ViperMiniSEFirmwareTools](https://github.com/qimosakuyu/ViperMiniSEFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
+| **炼狱蝰蛇 V3 Pro** (DeathAdder V3 Pro) | `00B6` / `00B7`（原装）<br>`00C2` / `00C3`（Alt USB / 8K 接收器） | **[DeathAdderV3ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
+| **炼狱蝰蛇 V3 有线** (DeathAdder V3 Wired) | `00B2`（纯有线 8K） | **[DeathAdderV3WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3WiredFirmwareTools)** | 开机默认锁 20,000 FPS & 关 Motion Sync + 解锁 8 项 PAW3950 调参 + RAM 16 槽挂起唤醒重放（不含帧同步） |
+| **炼狱蝰蛇 V4 Pro** (DeathAdder V4 Pro) | `00BE` / `00BF` | **[DeathAdderV4ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV4ProFirmwareTools)** | SUIT `#radio` 离线阈值补丁与回滚校验工具（**暂不含 `0B:86` 实时 SPI 调参与帧同步**） |
 
 ### PAW3399 (Focus+ 20K) & Focus X 26K
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力（RazerConfig 白名单实证） |
 |---|---|---|---|
-| **毒蝰终极版** (Viper Ultimate) | `007A` / `007B` | **[ViperUltimateFirmwareTools](https://github.com/qimosakuyu/ViperUltimateFirmwareTools)** | Motion Sync (`0D:48`) + 防休眠 (`00:40`) + 原生帧率档 (`07:42`) |
-| **毒蝰 8KHz** (Viper 8KHz) | `0091`（纯有线） | **[Viper8KFirmwareTools](https://github.com/qimosakuyu/Viper8KFirmwareTools)** | Motion Sync (`0D:48`) + 防休眠 (`00:40`) + 原生帧率档 (`07:42`) |
-| **炼狱蝰蛇 V2 Pro** (DeathAdder V2 Pro) | `007C` / `007D` | **[DeathAdderV2ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV2ProFirmwareTools)** | Motion Sync (`0D:48`) + 防休眠 (`00:40`) + 原生帧率档 (`07:42`) |
-| **炼狱蝰蛇 V2 有线** (DeathAdder V2 Wired) | `0084`（纯有线） | **[DeathAdderV2WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV2WiredFirmwareTools)** | Motion Sync (`0D:48`) + 防休眠 (`00:40`) + 原生帧率档 (`07:42`) |
-| **炼狱蝰蛇 V3 极速版** (DeathAdder V3 HyperSpeed) | `00C4` / `00C5` | **[DeathAdderV3HyperSpeedFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3HyperSpeedFirmwareTools)** | 防休眠 (`00:40`) + Focus X 26K 原生帧率档 (`07:42`/`06:62`) |
+| **毒蝰终极版** (Viper Ultimate) | `007A` / `007B` | **[ViperUltimateFirmwareTools](https://github.com/qimosakuyu/ViperUltimateFirmwareTools)** | 3 项原生解锁：扫描帧率 2 档 (`07:42`) + Motion Sync (`0D:48`) + 防休眠 (`00:40`) + RAM 16 槽重放（最高 1000Hz） |
+| **毒蝰 8KHz** (Viper 8KHz) | `0091`（纯有线 8K） | **[Viper8KFirmwareTools](https://github.com/qimosakuyu/Viper8KFirmwareTools)** | 3 项原生解锁：扫描帧率 2 档 (`07:42`) + Motion Sync (`0D:48`) + 防休眠 (`00:40`) + RAM 16 槽重放 |
+| **炼狱蝰蛇 V2 Pro** (DeathAdder V2 Pro) | `007C` / `007D` | **[DeathAdderV2ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV2ProFirmwareTools)** | 3 项原生解锁：扫描帧率 2 档 (`07:42`) + Motion Sync (`0D:48`) + 防休眠 (`00:40`) + RAM 16 槽重放（最高 1000Hz） |
+| **炼狱蝰蛇 V2 有线** (DeathAdder V2 Wired) | `0084`（纯有线 1K） | **[DeathAdderV2WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV2WiredFirmwareTools)** | 3 项原生解锁：扫描帧率 2 档 (`07:42`) + Motion Sync (`0D:48`) + 防休眠 (`00:40`) + RAM 16 槽重放 |
+| **炼狱蝰蛇 V3 极速版** (DeathAdder V3 HyperSpeed) | `00C4` / `00C5` | **[DeathAdderV3HyperSpeedFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3HyperSpeedFirmwareTools)** | 2 项原生解锁：Focus X 26K 扫描帧率 2 档 (`07:42`/`06:62`) + 防休眠 (`00:40`) + RAM 16 槽重放（不含 Motion Sync） |
 
 ---
 
@@ -57,6 +57,6 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 
 ## 4. 开源协议与底线 / License & Notice
 
-- 所有原创仓库均采用 **自定义非商用与实质二次开发协议**：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名）。
-- 毒蝰 V4 Pro 相关两仓（`ViperV4ProConfig` / `ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker` 的非商用与禁止转载协议。
+- **14 个原创仓库**均采用 **自定义非商用与实质二次开发协议**（`Non-Commercial Personal Use & Substantive Derivative License`）：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名；此前曾以 MIT 发布的早期历史版本/提交仍按当时协议有效，新协议不具追溯力）。
+- **2 个毒蝰 V4 Pro 上游衍生仓库**（`ViperV4ProConfig`、`ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker` 的非商用、禁止转载与署名协议。
 - 所有固件工具均与 Razer Inc. 无任何隶属或授权关系；修改/刷写固件风险自担，切勿拿唯一主力鼠标盲刷未经真机验证的实验版本。

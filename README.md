@@ -47,6 +47,11 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 | **炼狱蝰蛇 V2 有线** (DeathAdder V2 Wired) | `0084`（纯有线 1K） | **[DeathAdderV2WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV2WiredFirmwareTools)** | 3 项原生解锁：扫描帧率 2 档 (`07:42`) + Motion Sync (`0D:48`) + 防休眠 (`00:40`) + RAM 16 槽重放 |
 | **炼狱蝰蛇 V3 极速版** (DeathAdder V3 HyperSpeed) | `00C4` / `00C5` | **[DeathAdderV3HyperSpeedFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3HyperSpeedFirmwareTools)** | 2 项原生解锁：Focus X 26K 扫描帧率 2 档 (`07:42`/`06:62`) + 防休眠 (`00:40`) + RAM 16 槽重放（不含 Motion Sync） |
 
+### PMW3389
+| 鼠标型号 | 硬件 PID | 固件仓库 | 核心能力 |
+|---|---|---|---|
+| **毒蝰有线版** (Viper Wired) | `0078`（纯有线 1K） | **[ViperWiredFirmwareTools](https://github.com/qimosakuyu/ViperWiredFirmwareTools)** | 4 项底层解锁：硬件角度旋转微调 (±30°) + 防休眠 + 直线修正 + 静默高度 (LOD)（实验性，RAM 仅限当前会话） |
+
 ---
 
 ## 3. 其他工具 / Other Utilities
@@ -57,6 +62,6 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 
 ## 4. 开源协议与底线 / License & Notice
 
-- **14 个原创仓库**均采用 **自定义非商用与实质二次开发协议**（`Non-Commercial Personal Use & Substantive Derivative License`）：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名；此前曾以 MIT 发布的早期历史版本/提交仍按当时协议有效，新协议不具追溯力）。
+- **15 个原创工具仓库**均采用 **自定义非商用与实质二次开发协议**（`Non-Commercial Personal Use & Substantive Derivative License`）：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名；此前曾以 MIT 发布的早期历史版本/提交仍按当时协议有效，新协议不具追溯力）。
 - **2 个毒蝰 V4 Pro 上游衍生仓库**（`ViperV4ProConfig`、`ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker` 的非商用、禁止转载与署名协议。
 - 所有固件工具均与 Razer Inc. 无任何隶属或授权关系；修改/刷写固件风险自担，切勿拿唯一主力鼠标盲刷未经真机验证的实验版本。

@@ -68,7 +68,7 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 
 <!-- LEGAL-NOTICE:START -->
 ## 免责声明与合规边界 / Disclaimer
-- 所有仓库均为独立社区开源项目，与 Razer、Valve、EA 等厂商无关联，不含官方闭源固件或第三方二进制，按 MIT 协议原样（AS-IS）提供。
-- 完整源码与发布包均在 GitHub 免费获取，警惕二手平台收费搬运与篡改风险；权利人异议请提交 [GitHub Issues](https://github.com/qimosakuyu/qimosakuyu/issues) 核实处理。
+- 所有仓库均为独立社区项目，与 Razer、Valve、EA 等厂商无关联，不含官方闭源固件或第三方二进制；均依据各仓 LICENSE（非商用许可）按原样（AS-IS）提供。
+- 完整源码与发布包均在 GitHub 免费获取，严禁商用及二手平台付费倒卖搬运；权利人异议请提交 [GitHub Issues](https://github.com/qimosakuyu/qimosakuyu/issues) 核实处理。
 - 完整条款见统一母版：[DISCLAIMER.md](https://github.com/qimosakuyu/qimosakuyu/blob/main/DISCLAIMER.md)。
 <!-- LEGAL-NOTICE:END -->

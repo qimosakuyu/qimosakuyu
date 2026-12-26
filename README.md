@@ -15,7 +15,7 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 |---|---|---|
 | **雷蛇全系主流鼠标与接收器（共覆盖 91 个已知硬件 PID）**，含毒蝰 V3 Pro / V2 Pro / Mini SE / 终极版 / 8K、炼狱蝰蛇 V4 Pro / V3 Pro / V3 有线 / V3 极速版 / V2 等 | **[RazerConfig](https://github.com/qimosakuyu/RazerConfig)** | 纯 C 单文件免安装，原厂固件开箱即用；刷入对应解锁固件后自动开放该芯片支持的底层寄存器项。 |
 | **毒蝰 V4 Pro**（有线 `0x00E5` / 无线 `0x00E6`，Focus Pro 50K Gen-3） | **[ViperV4ProConfig](https://github.com/qimosakuyu/ViperV4ProConfig)** | 专版纯 C 驱动（完整保留原作者 `Qiye-Theideamaker` 协议），支持 4 档大白话手感预设、16K 锁相 / 自由异步与板载 Flash 持久化。 |
-| 毒蝰 V3 Pro（**已归档旧版，新用户勿选**） | [ViperConfig](https://github.com/qimosakuyu/ViperConfig) | 早期单机型历史版本，毒蝰 V3 Pro 用户请直接使用上方主力的 **RazerConfig**。 |
+| 毒蝰 V3 Pro（**旧版单机型，仅维护修补，新用户优先选 RazerConfig**） | [ViperConfig](https://github.com/qimosakuyu/ViperConfig) | 早期单机型版本（未归档，仅作安全/兼容修补）；毒蝰 V3 Pro 新用户请优先使用上方主力的 **RazerConfig**。 |
 
 ---
 

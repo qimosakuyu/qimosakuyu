@@ -65,3 +65,10 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 - **15 个原创工具仓库**均采用 **自定义非商用与实质二次开发协议**（`Non-Commercial Personal Use & Substantive Derivative License`）：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名；此前曾以 MIT 发布的早期历史版本/提交仍按当时协议有效，新协议不具追溯力）。
 - **2 个毒蝰 V4 Pro 上游衍生仓库**（`ViperV4ProConfig`、`ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker` 的非商用、禁止转载与署名协议。
 - 所有固件工具均与 Razer Inc. 无任何隶属或授权关系；修改/刷写固件风险自担，切勿拿唯一主力鼠标盲刷未经真机验证的实验版本。
+
+<!-- LEGAL-NOTICE:START -->
+## 免责声明与合规边界 / Disclaimer
+- 所有仓库均为独立社区开源项目，与 Razer、Valve、EA 等厂商无关联，不含官方闭源固件或第三方二进制，按 MIT 协议原样（AS-IS）提供。
+- 完整源码与发布包均在 GitHub 免费获取，警惕二手平台收费搬运与篡改风险；权利人异议请提交 [GitHub Issues](https://github.com/qimosakuyu/qimosakuyu/issues) 核实处理。
+- 完整条款见统一母版：[DISCLAIMER.md](https://github.com/qimosakuyu/qimosakuyu/blob/main/DISCLAIMER.md)。
+<!-- LEGAL-NOTICE:END -->

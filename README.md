@@ -32,9 +32,9 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力 |
 |---|---|---|---|
 | **毒蝰 V3 Pro** (Viper V3 Pro) | `00C0` / `00C1` | **[ViperV3ProFirmwareTools](https://github.com/qimosakuyu/ViperV3ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参 + **实验性硬件 Frame Sync 帧同步**（`v1.17.00-r3c`） |
-| **毒蝰 V2 Pro** (Viper V2 Pro) | `00A5` / `00A6` | **[ViperV2ProFirmwareTools](https://github.com/qimosakuyu/ViperV2ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
-| **毒蝰 Mini SE** (Viper Mini SE) | `009E` / `009F` | **[ViperMiniSEFirmwareTools](https://github.com/qimosakuyu/ViperMiniSEFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
-| **炼狱蝰蛇 V3 Pro** (DeathAdder V3 Pro) | `00B6` / `00B7`（原装）<br>`00C2` / `00C3`（Alt USB / 8K 接收器） | **[DeathAdderV3ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放（断电恢复原厂，不含帧同步） |
+| **毒蝰 V2 Pro** (Viper V2 Pro) | `00A5` / `00A6` | **[ViperV2ProFirmwareTools](https://github.com/qimosakuyu/ViperV2ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放 + 实验性硬件帧同步构建器（断电恢复原厂，帧同步尚未真机验收） |
+| **毒蝰 Mini SE** (Viper Mini SE) | `009E` / `009F` | **[ViperMiniSEFirmwareTools](https://github.com/qimosakuyu/ViperMiniSEFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放 + 实验性硬件帧同步构建器（断电恢复原厂，帧同步尚未真机验收） |
+| **炼狱蝰蛇 V3 Pro** (DeathAdder V3 Pro) | `00B6` / `00B7`（原装）<br>`00C2` / `00C3`（Alt USB / 8K 接收器） | **[DeathAdderV3ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3ProFirmwareTools)** | 解锁 8 项 PAW3950 底层调参（8 档帧率/落地响应/死区/平滑等）+ RAM 16 槽重放 + 实验性硬件帧同步构建器（断电恢复原厂，帧同步尚未真机验收） |
 | **炼狱蝰蛇 V3 有线** (DeathAdder V3 Wired) | `00B2`（纯有线 8K） | **[DeathAdderV3WiredFirmwareTools](https://github.com/qimosakuyu/DeathAdderV3WiredFirmwareTools)** | 开机默认锁 20,000 FPS & 关 Motion Sync + 解锁 8 项 PAW3950 调参 + RAM 16 槽挂起唤醒重放（不含帧同步） |
 | **炼狱蝰蛇 V4 Pro** (DeathAdder V4 Pro) | `00BE` / `00BF` | **[DeathAdderV4ProFirmwareTools](https://github.com/qimosakuyu/DeathAdderV4ProFirmwareTools)** | SUIT `#radio` 离线阈值补丁与回滚校验工具（**暂不含 `0B:86` 实时 SPI 调参与帧同步**） |
 

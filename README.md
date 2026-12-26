@@ -14,7 +14,7 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 | 适用鼠标 / Target Mice | 推荐驱动 / Driver | 说明 / Notes |
 |---|---|---|
 | **雷蛇全系主流鼠标与接收器（共覆盖 91 个已知硬件 PID）**，含毒蝰 V3 Pro / V2 Pro / Mini SE / 终极版 / 8K、炼狱蝰蛇 V4 Pro / V3 Pro / V3 有线 / V3 极速版 / V2 等 | **[RazerConfig](https://github.com/qimosakuyu/RazerConfig)** | 纯 C 单文件免安装，原厂固件开箱即用；刷入对应解锁固件后自动开放该芯片支持的底层寄存器项。 |
-| **毒蝰 V4 Pro**（有线 `0x00E5` / 无线 `0x00E6`，Focus Pro 50K Gen-3） | **[ViperV4ProConfig](https://github.com/qimosakuyu/ViperV4ProConfig)** | 专版纯 C 驱动（完整保留原作者 `Qiye-Theideamaker` 协议），支持 4 档大白话手感预设、16K 锁相 / 自由异步与板载 Flash 持久化。 |
+| **毒蝰 V4 Pro**（有线 `0x00E5` / 无线 `0x00E6`，Focus Pro 50K Gen-3） | **[ViperV4ProConfig](https://github.com/qimosakuyu/ViperV4ProConfig)** | 专版纯 C 驱动（完整保留原作者 `Qiye-Theideamaker & loannes` 协议），支持 4 档大白话手感预设、16K 锁相 / 自由异步与板载 Flash 持久化。 |
 | 毒蝰 V3 Pro（**旧版单机型，仅维护修补，新用户优先选 RazerConfig**） | [ViperConfig](https://github.com/qimosakuyu/ViperConfig) | 早期单机型版本（未归档，仅作安全/兼容修补）；毒蝰 V3 Pro 新用户请优先使用上方主力的 **RazerConfig**。 |
 
 ---
@@ -26,7 +26,7 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 ### Focus Pro 50K Gen-3
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力 |
 |---|---|---|---|
-| **毒蝰 V4 Pro** (Viper V4 Pro) | `00E5` / `00E6` | **[ViperV4ProFirmwareTools](https://github.com/qimosakuyu/ViperV4ProFirmwareTools)** | `0B:86` 实时通道 + `Block_A102` 板载掉电持久化 + 16K 锁相 / 自由异步（衍生自 `Qiye-Theideamaker`） |
+| **毒蝰 V4 Pro** (Viper V4 Pro) | `00E5` / `00E6` | **[ViperV4ProFirmwareTools](https://github.com/qimosakuyu/ViperV4ProFirmwareTools)** | `0B:86` 实时通道 + `Block_A102` 板载掉电持久化 + 16K 锁相 / 自由异步（衍生自 `Qiye-Theideamaker & loannes`） |
 
 ### PAW3950 (Focus Pro 30K / 35K / 45K)
 | 鼠标型号 | 硬件 PID（有线 / 无线） | 固件仓库 | 核心能力 |
@@ -63,7 +63,7 @@ Lightweight pure-C native Win32 drivers for Razer gaming mice, offline firmware 
 ## 4. 开源协议与底线 / License & Notice
 
 - **15 个原创工具仓库**均采用 **自定义非商用与实质二次开发协议**（`Non-Commercial Personal Use & Substantive Derivative License`）：欢迎个人免费自用、学习、改自己喜欢的 UI、优化底层逻辑；**严禁任何商业倒卖/收费代刷，严禁原样搬运或换皮重发**（公开发布衍生版须包含实质原创改动并保留署名；此前曾以 MIT 发布的早期历史版本/提交仍按当时协议有效，新协议不具追溯力）。
-- **2 个毒蝰 V4 Pro 上游衍生仓库**（`ViperV4ProConfig`、`ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker` 的非商用、禁止转载与署名协议。
+- **2 个毒蝰 V4 Pro 上游衍生仓库**（`ViperV4ProConfig`、`ViperV4ProFirmwareTools`）完整保留原作者 `Qiye-Theideamaker & loannes` 的非商用、禁止转载与署名协议。
 - 所有固件工具均与 Razer Inc. 无任何隶属或授权关系；修改/刷写固件风险自担，切勿拿唯一主力鼠标盲刷未经真机验证的实验版本。
 
 <!-- LEGAL-NOTICE:START -->
